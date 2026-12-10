@@ -118,3 +118,4 @@ Made by **h3nix**. If this fixed your bubbles, that's all the credit I need.
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
